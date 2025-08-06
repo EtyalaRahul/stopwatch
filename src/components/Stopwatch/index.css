@@ -1,0 +1,85 @@
+.main-div {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-lg-bg.png');
+  background-size: cover;
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+}
+
+@media (max-width: 576px) {
+  .main-div {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-sm-bg.png');
+    padding-left: 20px;
+  }
+}
+
+.heading {
+  font-size: 36px;
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+.timer-container {
+  background-color: #ffffff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+  width: 260px;
+  text-align: center;
+}
+
+.icon-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stopwatch-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.timer-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.timer-display {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #1e293b;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.start-btn {
+  background-color: #16a34a;
+}
+
+.stop-btn {
+  background-color: #dc2626;
+}
+
+.reset-btn {
+  background-color: #f59e0b;
+}
